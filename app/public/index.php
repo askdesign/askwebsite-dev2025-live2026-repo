@@ -198,8 +198,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="cta-item-last d-grid align-content-between">
           <div class-="cta-item-content">
 						<h2 class="cta-item-hd">Newest Blog Post</h2>
-						<p class="cta-item-text"><strong>WordPress Block Patterns: A Practical Guide (Part 1)
-</strong> - Learn how to use, edit, and detach WordPress block patterns. My guide breaks down theme-packaged, synced, and unsynced patterns step by step. • <a href="https://youtu.be/Wdq1kFfWtcE">With video tut!</a></p>
+						<p class="cta-item-text"><strong>WordPress Block Patterns: Saving Patterns to a Theme (Part 2)
+</strong> - Saving WordPress block patterns as theme files is the key to reusing them across projects. My guide takes you through the steps of exporting. • <a href="https://youtu.be/0ehXPHNkNzE?si=Ej5gz97Jnfvrln9v">With video tut!</a></p>
           </div>
 
           <div class="cta-item-button">

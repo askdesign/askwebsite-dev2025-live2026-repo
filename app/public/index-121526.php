@@ -198,7 +198,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="cta-item-last d-grid align-content-between">
           <div class-="cta-item-content">
 						<h2 class="cta-item-hd">Newest Blog Post</h2>
-						<p class="cta-item-text"><strong>Using Font Awesome with WordPress (Part 2: Manual Set Up) </strong> - Last month’s tut reviewed how to use the Font Awesome plugin for a live WordPress site. This month's tutorial demonstrates how to manually set up Font Awesome with theme.json and functions.php.</p>
+						<p class="cta-item-text"><strong>WordPress Block Patterns: A Practical Guide (Part 1)
+</strong> - Learn how to use, edit, and detach WordPress block patterns. My guide breaks down theme-packaged, synced, and unsynced patterns step by step. • <a href="https://youtu.be/Wdq1kFfWtcE">With video tut!</a></p>
           </div>
 
           <div class="cta-item-button">
